@@ -1,0 +1,595 @@
+{
+  "Apple___Apple_scab": {
+    "description": "Apple scab is a fungal disease caused by Venturia inaequalis, leading to olive-green to black spots on leaves and fruit.",
+    "prevention": [
+      "Plant resistant apple varieties where possible.",
+      "Apply fungicides in early spring before bud break, following a schedule based on local weather conditions.",
+      "Prune trees to improve air circulation and reduce humidity around foliage.",
+      "Remove and destroy fallen leaves in autumn to eliminate overwintering spores.",
+      "Avoid overhead irrigation to keep leaves dry."
+    ],
+    "treatment": [
+      "Apply protective fungicides like captan or mancozeb at the first sign of infection.",
+      "Use systemic fungicides such as myclobutanil for curative control.",
+      "Remove and dispose of infected leaves and fruit to limit spread.",
+      "Monitor for new growth and reapply fungicides as needed during wet periods."
+    ]
+  },
+  "Apple___Black_rot": {
+    "description": "Black rot, caused by Diplodia seriata, results in dark, sunken lesions on fruit and cankers on branches.",
+    "prevention": [
+      "Choose disease-resistant apple cultivars.",
+      "Maintain good tree vigor through balanced fertilization and watering.",
+      "Prune out dead or infected wood during dry weather.",
+      "Apply copper-based fungicides in spring.",
+      "Sanitize pruning tools between cuts."
+    ],
+    "treatment": [
+      "Remove and destroy infected branches and fruit promptly.",
+      "Apply fungicides like thiophanate-methyl to protect healthy tissue.",
+      "Improve air flow by thinning the canopy.",
+      "Avoid excessive nitrogen fertilization that promotes succulent growth."
+    ]
+  },
+  "Apple___Cedar_apple_rust": {
+    "description": "Cedar apple rust, caused by Gymnosporangium juniperi-virginianae, produces orange-yellow spots on leaves and fruit.",
+    "prevention": [
+      "Remove nearby cedar or juniper hosts that harbor the alternate stage of the fungus.",
+      "Plant rust-resistant apple varieties.",
+      "Apply fungicides starting at the pink bud stage.",
+      "Space trees adequately for good air circulation.",
+      "Rake and destroy fallen leaves."
+    ],
+    "treatment": [
+      "Use fungicides such as triadimefon or myclobutanil at early infection signs.",
+      "Prune galls from cedar hosts to reduce spore production.",
+      "Remove spotted leaves and fruit.",
+      "Repeat applications every 7-10 days during rainy periods."
+    ]
+  },
+  "Apple___healthy": {
+    "description": "Healthy apple leaves show no signs of disease or pest damage.",
+    "prevention": [
+      "Follow integrated pest management practices.",
+      "Ensure proper soil drainage and pH (6.0-6.5).",
+      "Provide consistent watering without overwatering.",
+      "Fertilize based on soil tests.",
+      "Monitor regularly for early detection of issues."
+    ],
+    "treatment": [
+      "No specific treatment needed; maintain cultural practices.",
+      "Address any nutrient deficiencies promptly."
+    ]
+  },
+  "Blueberry___healthy": {
+    "description": "Healthy blueberry leaves are free from spots, discoloration, or wilting.",
+    "prevention": [
+      "Plant in acidic soil (pH 4.5-5.5) with good drainage.",
+      "Use mulch to retain moisture and suppress weeds.",
+      "Avoid overhead watering; use drip irrigation.",
+      "Prune annually to promote airflow.",
+      "Monitor for birds and insects."
+    ],
+    "treatment": [
+      "No treatment for healthy plants; focus on maintenance.",
+      "Correct any environmental stress like drought or poor soil."
+    ]
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "description": "Powdery mildew on cherry, caused by Podosphaera clandestina, appears as white powdery growth on leaves and shoots.",
+    "prevention": [
+      "Select resistant cherry varieties.",
+      "Ensure good air circulation through pruning.",
+      "Avoid excessive nitrogen fertilizer.",
+      "Apply sulfur-based fungicides preventively in spring.",
+      "Water at the base of plants."
+    ],
+    "treatment": [
+      "Apply fungicides like potassium bicarbonate or triadimefon.",
+      "Remove infected shoots and dispose of them.",
+      "Improve sunlight exposure by thinning dense areas.",
+      "Repeat treatments every 7-14 days if conditions favor disease."
+    ]
+  },
+  "Cherry_(including_sour)___healthy": {
+    "description": "Healthy cherry leaves exhibit vibrant green color without fungal growth or spots.",
+    "prevention": [
+      "Maintain soil pH around 6.0-7.0.",
+      "Provide full sun and well-drained soil.",
+      "Prune to open the canopy.",
+      "Use bird netting if needed.",
+      "Regular scouting for pests."
+    ],
+    "treatment": [
+      "Not applicable; sustain health through balanced care."
+    ]
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "description": "Gray leaf spot on corn, caused by Cercospora zeae-maydis, shows as rectangular grayish lesions on leaves.",
+    "prevention": [
+      "Rotate crops with non-host plants for at least 2 years.",
+      "Plant resistant hybrids.",
+      "Apply foliar fungicides at tasseling stage.",
+      "Remove crop residue after harvest.",
+      "Avoid stress from drought or nutrient imbalance."
+    ],
+    "treatment": [
+      "Spray with azoxystrobin or chlorothalonil at early symptoms.",
+      "Destroy infected debris.",
+      "Ensure adequate potassium levels for plant resistance.",
+      "Monitor field humidity."
+    ]
+  },
+  "Corn_(maize)___Common_rust_": {
+    "description": "Common rust on corn, caused by Puccinia sorghi, produces reddish-brown pustules on leaves.",
+    "prevention": [
+      "Use rust-resistant corn varieties.",
+      "Crop rotation to break disease cycle.",
+      "Destroy volunteer corn plants.",
+      "Apply fungicides if rust is forecast.",
+      "Plant early to avoid peak spore release."
+    ],
+    "treatment": [
+      "Fungicides like propiconazole can suppress spread.",
+      "Remove lower leaves if infected.",
+      "Increase spacing for better airflow.",
+      "Harvest and till under residue promptly."
+    ]
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "description": "Northern leaf blight, caused by Exserohilum turcicum, causes elongated tan lesions with dark borders.",
+    "prevention": [
+      "Select resistant hybrids.",
+      "Rotate with soybeans or other crops.",
+      "Bury residue deeply.",
+      "Foliar fungicide applications at V8 growth stage.",
+      "Manage irrigation to reduce leaf wetness."
+    ],
+    "treatment": [
+      "Apply strobilurin fungicides for control.",
+      "Remove severely infected plants.",
+      "Fertilize to boost plant vigor.",
+      "Scout fields weekly during humid weather."
+    ]
+  },
+  "Corn_(maize)___healthy": {
+    "description": "Healthy corn shows uniform green leaves without lesions or discoloration.",
+    "prevention": [
+      "Optimal planting density and soil fertility.",
+      "Integrated pest management.",
+      "Adequate water and nutrient supply.",
+      "Weed control.",
+      "Variety selection for local conditions."
+    ],
+    "treatment": [
+      "Maintain practices to prevent decline."
+    ]
+  },
+  "Grape___Black_rot": {
+    "description": "Black rot on grapes, caused by Guignardia bidwellii, leads to brown spots on leaves and black rot on fruit.",
+    "prevention": [
+      "Destroy mummified fruit and debris.",
+      "Use resistant varieties like Concord.",
+      "Apply fungicides from bud break to veraison.",
+      "Prune for canopy openness.",
+      "Avoid overhead sprinkler irrigation."
+    ],
+    "treatment": [
+      "Fungicides such as mancozeb or myclobutanil.",
+      "Remove infected clusters early.",
+      "Sanitize equipment.",
+      "Monitor with weather-based models."
+    ]
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "description": "Esca, caused by Phaeomoniella chlamydospora, causes sectoring and necrosis in wood and leaves.",
+    "prevention": [
+      "Delay pruning until late winter.",
+      "Use hot-water treatment for propagation material.",
+      "Avoid wounding vines during rainy periods.",
+      "Plant in well-drained soils.",
+      "Trunk paint with fungicides post-planting."
+    ],
+    "treatment": [
+      "No cure; remove and replace severely infected vines.",
+      "Apply preventive fungicide sprays.",
+      "Improve drainage.",
+      "Double pruning technique to seal cuts."
+    ]
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "description": "Isariopsis leaf spot, caused by Phoma pomigena, results in small purple-brown spots on grape leaves.",
+    "prevention": [
+      "Sanitation: remove fallen leaves.",
+      "Fungicide applications in wet seasons.",
+      "Balanced fertilization.",
+      "Good airflow through canopy management.",
+      "Resistant rootstocks."
+    ],
+    "treatment": [
+      "Fungicides like captan.",
+      "Hand-remove spotted leaves.",
+      "Avoid stress conditions.",
+      "Monitor spore germination periods."
+    ]
+  },
+  "Grape___healthy": {
+    "description": "Healthy grapevines have green, unblemished leaves and vigorous growth.",
+    "prevention": [
+      "Proper trellis and training systems.",
+      "Soil pH 6.0-7.0.",
+      "Drip irrigation.",
+      "Annual pruning.",
+      "Pest monitoring."
+    ],
+    "treatment": [
+      "Ongoing cultural practices."
+    ]
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "description": "Huanglongbing (HLB), caused by Candidatus Liberibacter, yellows leaves and fruits, leading to tree decline.",
+    "prevention": [
+      "Use virus-free nursery stock.",
+      "Control Asian citrus psyllid vectors with insecticides.",
+      "Remove infected trees promptly.",
+      "Plant in areas with low psyllid pressure.",
+      "Reflective mulches to repel vectors."
+    ],
+    "treatment": [
+      "No cure; manage with nutrition (e.g., micronutrient foliar sprays).",
+      "Intensive psyllid control.",
+      "Replant with resistant varieties if available.",
+      "Soil amendments for tree support."
+    ]
+  },
+  "Orange___Citrus_leaf_miner": {
+    "description": "Citrus leaf miner, caused by Phyllocnistis citrella, creates silvery trails on young leaves.",
+    "prevention": [
+      "Monitor new flushes.",
+      "Avoid excessive nitrogen.",
+      "Use sticky traps for adults.",
+      "Encourage natural enemies like parasitic wasps.",
+      "Delay planting until cooler months."
+    ],
+    "treatment": [
+      "Insecticides like spinosad during flush.",
+      "Remove infested leaves.",
+      "Horticultural oils for crawlers.",
+      "Systemic insecticides for severe cases."
+    ]
+  },
+  "Peach___Bacterial_cancer": {
+    "description": "Bacterial cancer, caused by Pseudomonas syringae pv. persicae, produces gummosis and cankers on peach trees.",
+    "prevention": [
+      "Copper sprays in dormant season.",
+      "Avoid pruning in wet weather.",
+      "Use certified disease-free rootstock.",
+      "Improve drainage.",
+      "Balance fertilization."
+    ],
+    "treatment": [
+      "Prune out cankers in dry conditions.",
+      "Apply bactericides like streptomycin.",
+      "Protect wounds with pruning paint.",
+      "Remove severely affected trees."
+    ]
+  },
+  "Peach___Bacterial_spot": {
+    "description": "Bacterial spot, caused by Xanthomonas arboricola pv. pruni, spots leaves and fruit, causing defoliation.",
+    "prevention": [
+      "Resistant varieties like 'Redhaven'.",
+      "Copper and mancozeb sprays.",
+      "Sanitation of debris.",
+      "Irrigate early morning.",
+      "Windbreaks to reduce spread."
+    ],
+    "treatment": [
+      "Foliar bactericides at petal fall.",
+      "Remove infected leaves.",
+      "Avoid overhead watering.",
+      "Nutritional support for vigor."
+    ]
+  },
+  "Peach___healthy": {
+    "description": "Healthy peach trees display lush green foliage without spots or gummosis.",
+    "prevention": [
+      "Chill hours fulfillment.",
+      "Well-drained sandy loam soil.",
+      "Annual pruning.",
+      "Thinning fruit.",
+      "Pest scouting."
+    ],
+    "treatment": [
+      "Routine care."
+    ]
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "description": "Bacterial spot on bell peppers, caused by Xanthomonas spp., creates water-soaked spots on leaves and fruit.",
+    "prevention": [
+      "Use disease-free seeds and transplants.",
+      "Copper-based bactericides.",
+      "Crop rotation 2-3 years.",
+      "Avoid overhead irrigation.",
+      "Resistant cultivars like 'King Arthur'."
+    ],
+    "treatment": [
+      "Apply fixed copper sprays.",
+      "Remove infected plants.",
+      "Actigard for induced resistance.",
+      "Sanitize tools and greenhouse."
+    ]
+  },
+  "Pepper,_bell___healthy": {
+    "description": "Healthy bell pepper plants have vibrant green leaves and firm fruits.",
+    "prevention": [
+      "Soil pH 6.0-6.8.",
+      "Full sun, 6-8 hours.",
+      "Mulching for moisture.",
+      "Stake for support.",
+      "Integrated pest control."
+    ],
+    "treatment": [
+      "Not required."
+    ]
+  },
+  "Potato___Early_blight": {
+    "description": "Early blight, caused by Alternaria solani, forms concentric ring lesions on potato leaves.",
+    "prevention": [
+      "Crop rotation 3 years.",
+      "Resistant varieties like 'Defender'.",
+      "Fungicides from row closure.",
+      "Destroy volunteers and debris.",
+      "Hilling for spore reduction."
+    ],
+    "treatment": [
+      "Fungicides: chlorothalonil or azoxystrobin.",
+      "Remove lower infected leaves.",
+      "Potassium-rich fertilizers.",
+      "Irrigate in morning."
+    ]
+  },
+  "Potato___Late_blight": {
+    "description": "Late blight, caused by Phytophthora infestans, causes irregular dark lesions and white sporulation.",
+    "prevention": [
+      "Resistant varieties like 'Defiance'.",
+      "No cull piles near fields.",
+      "Fungicides preventively.",
+      "Monitor with weather apps.",
+      "Good drainage."
+    ],
+    "treatment": [
+      "Immediate fungicide application (mancozeb + metalaxyl).",
+      "Destroy infected foliage.",
+      "Avoid wet foliage.",
+      "Harvest promptly if infected."
+    ]
+  },
+  "Potato___healthy": {
+    "description": "Healthy potatoes show no foliar lesions or tuber rot.",
+    "prevention": [
+      "Seed certification.",
+      "Optimal spacing.",
+      "Balanced NPK.",
+      "Foliar calcium.",
+      "Weed management."
+    ],
+    "treatment": [
+      "Maintenance."
+    ]
+  },
+  "Raspberry___healthy": {
+    "description": "Healthy raspberry canes are upright with green, unspotted leaves.",
+    "prevention": [
+      "Virus-free stock.",
+      "Trellis support.",
+      "Prune old canes.",
+      "Mulch for moisture.",
+      "Soil pH 5.5-6.5."
+    ],
+    "treatment": [
+      "Not applicable."
+    ]
+  },
+  "Soybean___healthy": {
+    "description": "Healthy soybean leaves are green and trifoliate without symptoms.",
+    "prevention": [
+      "Resistant varieties.",
+      "Rotation with corn.",
+      "Inoculation for nitrogen.",
+      "Weed control.",
+      "Irrigation management."
+    ],
+    "treatment": [
+      "Sustain health."
+    ]
+  },
+  "Squash___Powdery_mildew": {
+    "description": "Powdery mildew on squash, caused by Podosphaera xanthii, white powder on upper leaf surfaces.",
+    "prevention": [
+      "Resistant varieties like 'Defiant'.",
+      "Space plants for airflow.",
+      "Reflective mulches.",
+      "Sulfur fungicides early.",
+      "Morning watering."
+    ],
+    "treatment": [
+      "Baking soda spray or milk solution.",
+      "Fungicides: myclobutanil.",
+      "Prune affected leaves.",
+      "Improve ventilation."
+    ]
+  },
+  "Strawberry___Leaf_scorch": {
+    "description": "Leaf scorch on strawberry, caused by Diplocarpon earliae, V-shaped purple lesions.",
+    "prevention": [
+      "Resistant cultivars.",
+      "Remove old leaves post-harvest.",
+      "Fungicides in fall and spring.",
+      "Narrow rows.",
+      "Good drainage."
+    ],
+    "treatment": [
+      "Fungicides: captan.",
+      "Roguing infected plants.",
+      "Mulch with straw.",
+      "Avoid nitrogen excess."
+    ]
+  },
+  "Tomato___Bacterial_spot": {
+    "description": "Bacterial spot on tomato, Xanthomonas, small dark spots with yellow halos.",
+    "prevention": [
+      "Disease-free transplants.",
+      "Copper sprays.",
+      "Rotation 2 years.",
+      "Mulch to splash reduce.",
+      "Resistant varieties."
+    ],
+    "treatment": [
+      "Bactericides: copper + mancozeb.",
+      "Remove lower leaves.",
+      "Fixed copper.",
+      "Sanitation."
+    ]
+  },
+  "Tomato___Early_blight": {
+    "description": "Early blight on tomato, Alternaria solani, bull's-eye spots.",
+    "prevention": [
+      "Rotation.",
+      "Stake for airflow.",
+      "Mulch.",
+      "Fungicides early.",
+      "Resistant like 'Mountain Magic'."
+    ],
+    "treatment": [
+      "Chlorothalonil.",
+      "Remove debris.",
+      "Potassium boost.",
+      "Night watering avoid."
+    ]
+  },
+  "Tomato___Late_blight": {
+    "description": "Late blight on tomato, Phytophthora, water-soaked areas turning brown.",
+    "prevention": [
+      "Resistant hybrids.",
+      "Greenhouse for control.",
+      "Fungicides preventive.",
+      "Spacing.",
+      "Weather monitoring."
+    ],
+    "treatment": [
+      "Mancozeb + cymoxanil.",
+      "Destroy plants.",
+      "Copper.",
+      "Dry foliage."
+    ]
+  },
+  "Tomato___Leaf_Mold": {
+    "description": "Leaf mold on tomato, Cladosporium fulvum, yellow upper, green mold lower.",
+    "prevention": [
+      "Ventilation.",
+      "Resistant varieties.",
+      "Avoid wet leaves.",
+      "Crop rotation.",
+      "Fungicides."
+    ],
+    "treatment": [
+      "Mancozeb.",
+      "Prune for air.",
+      "Remove infected.",
+      "Humidity control."
+    ]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "description": "Septoria leaf spot, Septoria lycopersici, circular spots with pycnidia.",
+    "prevention": [
+      "Rotation 3 years.",
+      "Mulch.",
+      "Stake.",
+      "Fungicides from first bloom.",
+      "Resistant."
+    ],
+    "treatment": [
+      "Chlorothalonil.",
+      "Remove lower leaves.",
+      "Clean up.",
+      "Morning water."
+    ]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "description": "Two-spotted spider mite, Tetranychus urticae, stippling and webbing.",
+    "prevention": [
+      "Avoid drought.",
+      "Overhead water early.",
+      "Resistant varieties.",
+      "Predatory mites.",
+      "Monitor undersides."
+    ],
+    "treatment": [
+      "Insecticidal soap.",
+      "Miticides: abamectin.",
+      "Hose off.",
+      "Increase humidity."
+    ]
+  },
+  "Tomato___Target_Spot": {
+    "description": "Target spot, Corynespora cassiicola, concentric rings on leaves.",
+    "prevention": [
+      "Ventilation.",
+      "Rotation.",
+      "Fungicides.",
+      "Clean transplants.",
+      "Mulch."
+    ],
+    "treatment": [
+      "Azoxystrobin.",
+      "Remove affected.",
+      "Spacing.",
+      "Dry conditions."
+    ]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "description": "Tomato yellow leaf curl virus, Bemisia tabaci vector, upward curling, yellowing.",
+    "prevention": [
+      "Reflective mulch.",
+      "Yellow sticky traps.",
+      "Resistant varieties.",
+      "Weed control.",
+      "Row covers."
+    ],
+    "treatment": [
+      "No cure; control whiteflies with imidacloprid.",
+      "Remove infected.",
+      "Vector management.",
+      "Virus-free seed."
+    ]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "description": "Tomato mosaic virus, Tobacco mosaic virus related, mottling and malformation.",
+    "prevention": [
+      "Virus-free seed.",
+      "Sanitize tools.",
+      "Resistant rootstock.",
+      "Worker hygiene.",
+      "No tobacco near."
+    ],
+    "treatment": [
+      "No cure; rogue plants.",
+      "Control aphids.",
+      "Grafting.",
+      "Clean greenhouse."
+    ]
+  },
+  "Tomato___healthy": {
+    "description": "Healthy tomato plants have deep green leaves and robust fruit set.",
+    "prevention": [
+      "Soil pH 6.0-6.8.",
+      "Full sun.",
+      "Support.",
+      "Even watering.",
+      "Fertilize balanced."
+    ],
+    "treatment": [
+      "Routine."
+    ]
+  }
+}
